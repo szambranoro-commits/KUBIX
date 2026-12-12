@@ -6,6 +6,7 @@
 #define HUB75_BASE    0x00470000
 #define PS2_BASE      0x00480000
 #define NES_BASE      0x00490000
+#define I2C_BASE      0x00460000
 
 // UART register offsets (matching peripheral_uart.v addr[4:0])
 #define UART_DATA_OFFSET  0x08
